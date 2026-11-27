@@ -1,0 +1,53 @@
+Bitwise Operators:-->
+AND->a&b {jab dono conditions true ho tb hi final output true hoga}
+a b o/p
+0 0 0
+0 1 0
+1 0 0
+1 1 1
+
+OR->a|b {if ek bhi condition true hai output true hoga}
+a b o/p
+0 0 0
+0 1 1
+1 0 1
+1 1 1
+
+NOT-> ~a (tilda a) {if false input output true if input true output will be false}
+a NOT(a)
+0 1
+1 0
+
+XOR->a^b {same input ke liye 0 for diffrent inputs 1}
+a b o/p
+0 0 0
+0 1 1
+1 0 1
+1 1 0
+
+//case 
+bool a = false;
+bool b = false;
+cout<< ~a;  
+-Output is -1 why??
+because a = false matlab memory block mai 0 0 0 0 0 0 0 0 and jab NOT karenge 1 1 1 1 1 1 1 1 and jb read karega first value 1 dikhi means negative number baki pe 2's complement so the lefts 1 becomes 0 and then adding 1 to gives 0 0 0 0 0 0 1 so the output become - 1.
+
+
+Left and Right shift operator:
+<<      >>
+let's say a = 5 = 0 0 0 0 0 1 0 1;doing left shift 0 0 0 0 1 0 1 0 = 10. Conclusion left shift krne se 2 se multiply hota hai.
+
+int a = 12;
+a = a<<4; //number ka matlab ki kitne baar shift kr rahe hai, if negative shift garbage value milegi
+cout<<a<<endl;   // output-> 192 
+
+now,right shift mai kya divide by 2 keh sakte. there's a cache here
+int a = 20; // 00010100 = 20
+00010100
+      ↓
+00000101 = 5
+a = a >> 2;
+cout << a << endl;
+
+Right shift karne se number 2 se divide hota hai (per shift), positive integers ke liye. 
+a>>n = a/2^n
