@@ -107,3 +107,46 @@ continue:means skip kr do baki ka part continue ke baad ka
 
 
 Variable Scoping:
+
+//decalaration
+int a;
+//initialisation
+int b =5;
+//updation
+b=10;
+
+int b=6; //yeh line nhi chalegi because b ko phele hi initialise kr diya gaye hai ab usko bs update kr sakte hai
+
+//yeh run kr jayegi:
+if(true){
+      int b=15;
+}
+
+//but kyu ab yeh samjhte hai:
+dekho agar first wali b ki baat kare toh uska scope pure main() function ke andar hai but agar if ke b ko dekhe to uska scope sirf us if block ke andar hi hai bs
+
+global variable ko code mai kahi bhi use kr sakte hai but local variableko uske designated block ke andar hi use kr sakte hai
+
+
+
+Operator precendence: iski table online samjho 
+waise remember ki jarurat nhi normally bracket lago aur solve karo same as BODMAS
+
+
+Switch Case:
+switch(expression){
+      case 1:______
+      break;
+      case 2:______
+      break;
+      .
+      .
+      .
+      default:_______
+              _______
+}
+
+is break necessary in those statements??
+-> Yes, agar nhi kaorge toh uske next cases ki value bhi print hongi 
+
+can we use continue in switch cases??
