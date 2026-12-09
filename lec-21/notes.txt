@@ -86,3 +86,24 @@ cout<<(++a)*(++a);
 why?? //operator precendence mai yeh samjhenge
 
 
+Break and Continue Keyword:
+
+int n =5;
+for(int i=0;i<n;i++){
+      cout<<"Chini"<<endl;
+      break; //run once by adding it and then removing it and notice the changes
+}
+cout<<"Pitaji"<<endl;
+
+break:matlab jaise mila terminate krdo us loop ko and exit kr jao
+
+int n =5;
+for(int i=0;i<n;i++){
+      continue;//run once by adding it and then removing it and notice the changes
+      cout<<"chinipitaji"<<endl;
+}
+
+continue:means skip kr do baki ka part continue ke baad ka
+
+
+Variable Scoping:
