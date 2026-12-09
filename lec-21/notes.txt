@@ -51,3 +51,38 @@ cout << a << endl;
 
 Right shift karne se number 2 se divide hota hai (per shift), positive integers ke liye. 
 a>>n = a/2^n
+
+
+Pre/Post->Increment/Decrement Operator:
+pre increment: ++a [phele hi increment krlo & uske baad a ko use kr sakte ho]
+int a=5;
+cout<<++a;     //output:6
+
+post increment: a++ [phele use then increment]
+int a=5;
+cout<<a++; //output:5
+cout<<a;   //ouput:6 kyuki phele use ho chuka then update ho gayi value so again a ko output lenge toh updated value print hogi
+
+try these examples: 
+int a = 6;
+int c = ++a + 1;
+cout<<c;
+
+pre decrement: --a [phele decrease fir use karo]
+post decrement: a--[phele use karo then decrease karo]
+
+int a =3;
+int b=4;
+int c = (++a)*(--b); //a ki value phele increase hui so a=4 and b ki value bhi phele decrease hui so b=3 so output becomes 4*3=12
+cout<<c;
+
+make changes and play with it 
+
+cache: 
+is case mai kya hoga??
+int a =5;
+cout<<(++a)*(++a);
+//output is 49...
+why?? //operator precendence mai yeh samjhenge
+
+
