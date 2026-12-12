@@ -1,0 +1,115 @@
+Functions: linked with a well-defined task.
+ek aisa program jo ki ek well defined task hi kr sakta hai 
+
+Why functions?
+-code lenghty or bulky hote hai
+-not reusing a same thing har baar rewrite krte hai same chiz ko krwane ke liye
+-buggy bhi ho sakti hai as same chiz baar baar likh rahe so ek jagah glti is equal to har jagah glti
+-code readable nhi bachta
+
+Syntax:-
+return_type function_name (input_paramerters){
+    _________
+    __body/code___
+    _________
+}
+
+example:- 
+void printName(){
+    int n;
+    cout<"enter the value of n"<<endl;
+
+    cin>>n;
+    for(int i=0;i<n;i++){
+        cout<<"ChiniPitaji"<<endl;
+    }
+}
+int main(){
+    //function call
+    printName();
+}
+
+
+Function Call Stack:
+Stack is a type of Data structure used to store data in a specific way.(Last in First out).
+-konsi konsi fuction call ki gayi hai
+-kis function ne dusre function ko call kiya hai
+-function k kon kon se local variable hai
+-function kya return karra hai
+
+Pass by value kr rahe tb jo bhi value di jayegi uski copy create hoti hai void ke liye alag and main ke liye alag jaisa operation jaha perfoem karoge waise result milega dependind woh ksi block mai perform ho raha
+
+//Address finding
+int a =5;
+cout<<"Address of a is:"<< &a<< endl;
+
+//Write a function to add 2 numbers.
+
+int add(int a, int b){
+   int result=a+b;
+   return result;
+}
+
+int main(){
+    int a;
+    cout<<"enter the value of a"<<end;
+    cin>>a;
+
+    int b;
+    cout<<"enter the value of a"<<end;
+    cin>>b;
+
+    int sum =add(a,b);
+    cout<<"Addition result is:" <<sum<<endl;
+    return 0;
+}
+
+Point to remeber: jo bhi function bana rahe yaad se woh hamesha jaha pe call ki ja rahi us position se hamesha upar hi ho 
+agar krna bhi toh declaration wali part ko upar krke then niche kahi bhi define wali kr sakte but without declaration nhi kr sakte
+
+//find maximum of 3 numbers
+int findMax(int a,int b,int c){
+    if(a>b&&a>c){
+        return a;
+    }
+    else if(b>a&&b>c){
+        return b;
+    }
+    else{
+        return c;
+    }
+}
+
+int main(){
+    int a;
+    cout<<"enter the value of a"<<end;
+    cin>>a;
+
+    int b;
+    cout<<"enter the value of b<<endl;
+    cin>>b;
+
+    int c;
+    cout<<"enter the value of c<<endl;
+    cin>>c;
+
+    int max=max_of(a,b,c)
+    cout<<"maximum of these numbers"<<max<<endl;
+}
+
+
+//counting from 1 to n
+void printCounting(int n){
+    for(int i=1,i<=n,i++){
+        cout<<i<<" ";
+    }
+    cout<<endl;
+}
+int main(){
+    int n;
+    cin>>n;
+    printCounting(n);
+}
+
+//write a function of students and grade problem
+//sum of even number upto n
