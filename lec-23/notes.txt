@@ -45,3 +45,29 @@ int main(){
     int binary =decimalTobinaryMehtod1(n);
     cout<<binary<<endl;
 }
+
+
+
+Bitwise method->
+-obtain bit with bitwise AND operation i.e;(N&1)
+-Right shift N by 1.(N=N>>1)
+-repeat above steps till N>0
+-Reverse the bits so obtained
+
+code:
+int decimalTobinaryMehtod2(int n){
+    int binaryno =0;
+    int i=0;
+    while(n>0){
+        int bit=(n&1);
+        binaryno= bit*pow(10,i++)+binaryno;
+        n=n>>1;
+    }
+    return binaryno;
+}
+int main(){
+    int n;
+    cin>>n;
+    int binary =decimalTobinaryMehtod2(n);
+    cout<<binary<<endl;
+}
