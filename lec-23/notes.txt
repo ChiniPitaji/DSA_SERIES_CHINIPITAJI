@@ -1,0 +1,47 @@
+Number System:
+method to represent numeric values or quantities using different digits.
+
+Decimal System:
+-it has base 10
+-it uses digits from 0 to 9.
+-Base:it is the number of symbols(digits) a number system uses.
+
+Binary Number System:
+-number syatem using base 2
+-it uses only two digits i.e,0 and 1.
+
+
+Decimal to Binary Conversion:
+Division method->
+-divide number by 2
+-store reminder.(that will be bit in binary number)
+-repeat above steps with the quotient until quotient is less than 2
+-reverse the bits so obtained.
+
+example
+N=10
+division        remainder
+10/2            0
+5/2             1
+2/2             0
+1/2             1
+
+10=(1010)
+
+code:
+int decimalTobinaryMehtod1(int n){
+    int binaryno =0;
+    int i=0;
+    while(n>0){
+        int bit=n%2;
+        binaryno= bit*pow(10,i++)+binaryno;
+        n=n/2;
+    }
+    return binaryno;
+}
+int main(){
+    int n;
+    cin>>n;
+    int binary =decimalTobinaryMehtod1(n);
+    cout<<binary<<endl;
+}
